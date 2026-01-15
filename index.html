@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧮 Age Calculator</h1>
+        <form id="ageForm">
+            <div class="input-group">
+                <label for="birthDate">Birth Date:</label>
+                <input type="date" id="birthDate" required>
+            </div>
+            <button type="submit">Calculate Age</button>
+        </form>
+        
+        <div id="result" class="result hidden">
+            <h2>Your Age is:</h2>
+            <div class="age-display">
+                <span id="years">0</span> <span>Years</span>
+                <span id="months">0</span> <span>Months</span>
+                <span id="days">0</span> <span>Days</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
